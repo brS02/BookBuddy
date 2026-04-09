@@ -324,10 +324,10 @@
     @apply text-base font-medium text-black hover:opacity-70 transition-opacity cursor-pointer;
   }
   .nav-user-link {
-    @apply flex items-center gap-1 hover:opacity-70 transition-opacity;
+    @apply flex items-center gap-1.5 hover:opacity-70 transition-opacity leading-none;
   }
   .nav-user-name {
-    @apply hidden sm:inline text-base font-medium text-black;
+    @apply hidden sm:flex items-center text-base font-medium text-black;
   }
 
   /* ===========================================

@@ -1,3 +1,4 @@
+import { ClerkProvider } from "@clerk/nextjs";
 import type { Metadata } from "next";
 import {IBM_Plex_Serif, Inter, Mona_Sans} from "next/font/google";
 
@@ -37,8 +38,10 @@ export default function RootLayout({
       className={cn("h-full", "antialiased", ibmPlexSerif.variable, monaSans.variable, "font-sans", inter.variable)}
     >
       <body className="min-h-full flex flex-col relative font-sans">
-        <Navbar />
-        {children}
+        <ClerkProvider>
+          <Navbar />
+          {children}
+        </ClerkProvider>
       </body>
     </html>
   );
